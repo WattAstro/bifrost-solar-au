@@ -1,0 +1,53 @@
+target placements
+  Na D$_2$   588.995 nm  m = 38  x = 2365.2  y = 1812.5  on trace True  dispersion 0.00784 nm/px  white  334 ADU (0.23 of order peak)  2 km/s = 0.50 px
+  Na D$_2$   588.995 nm  m = 37  x =  561.0  y = 1766.7  on trace True  dispersion 0.00947 nm/px  white  432 ADU (0.25 of order peak)  2 km/s = 0.41 px
+  Na D$_1$   589.592 nm  m = 38  x = 2441.8  y = 1809.0  on trace True  dispersion 0.00776 nm/px  white  291 ADU (0.20 of order peak)  2 km/s = 0.51 px
+  Na D$_1$   589.592 nm  m = 37  x =  624.2  y = 1775.0  on trace True  dispersion 0.00943 nm/px  white  542 ADU (0.32 of order peak)  2 km/s = 0.42 px
+  H$\alpha$  656.280 nm  m = 34  x = 2139.1  y = 1966.1  on trace True  dispersion 0.00899 nm/px  white 1160 ADU (0.47 of order peak)  2 km/s = 0.49 px
+  H$\alpha$  656.280 nm  m = 33  x =  175.4  y = 1862.2  on trace False  dispersion 0.01083 nm/px  white   18 ADU (0.01 of order peak)  2 km/s = 0.40 px
+  H$\beta$   486.135 nm  m = 46  x = 2299.0  y = 1456.7  on trace False  dispersion 0.00655 nm/px  white   54 ADU (0.17 of order peak)  2 km/s = 0.50 px
+  H$\beta$   486.135 nm  m = 45  x =  804.4  y = 1430.6  on trace True  dispersion 0.00769 nm/px  white  190 ADU (0.51 of order peak)  2 km/s = 0.42 px
+neon line widths (full = +-10 px aperture, core = +-2 px)
+  m 41  x  744.9  533.0778 nm  peak     99  FWHM full  5.62 px  core  5.00 px  0.00846 nm/px  R full 11204  core 12603
+  m 41  x  867.1  534.1094 nm  peak     84  FWHM full  8.19 px  core  6.11 px  0.00839 nm/px  R full  7776  core 10428
+  m 41  x 1595.4  540.0562 nm  peak    337  FWHM full 14.84 px  core  9.08 px  0.00791 nm/px  R full  4601  core  7523
+  m 38  x  885.4  576.4419 nm  peak    422  FWHM full 10.04 px  core  5.87 px  0.00903 nm/px  R full  6361  core 10868
+  m 38  x 1517.0  582.0156 nm  peak    268  FWHM full 13.86 px  core  7.40 px  0.00858 nm/px  R full  4892  core  9167
+  m 38  x 1898.0  585.2488 nm  peak  12655  FWHM full 16.74 px  core 10.67 px  0.00827 nm/px  R full  4227  core  6630
+  m 38  x 2263.9  588.1895 nm  peak   2261  FWHM full 18.75 px  core  8.01 px  0.00794 nm/px  R full  3953  core  9249
+  m 37  x  475.4  588.1895 nm  peak   3192  FWHM full  5.62 px  core  5.02 px  0.00952 nm/px  R full 11006  core 12323
+  m 37  x 1153.1  594.4834 nm  peak  17633  FWHM full 12.19 px  core  6.59 px  0.00909 nm/px  R full  5366  core  9932
+  m 37  x 1494.6  597.5534 nm  peak   4504  FWHM full 14.50 px  core  8.05 px  0.00883 nm/px  R full  4666  core  8405
+  m 37  x 2131.6  602.9997 nm  peak   1814  FWHM full 18.32 px  core  8.43 px  0.00827 nm/px  R full  3977  core  8649
+  m 37  x 2686.0  607.4338 nm  peak   1081  FWHM full 19.66 px  core  7.52 px  0.00771 nm/px  R full  4007  core 10476
+  m 37  x 2972.8  609.6163 nm  peak    401  FWHM full 20.63 px  core  8.19 px  0.00739 nm/px  R full  3998  core 10070
+  m 36  x  319.2  602.9997 nm  peak    500  FWHM full  6.10 px  core  5.91 px  0.00986 nm/px  R full 10019  core 10346
+  m 36  x  776.4  607.4338 nm  peak  12655  FWHM full  7.64 px  core  5.30 px  0.00960 nm/px  R full  8289  core 11948
+  m 36  x 1005.9  609.6163 nm  peak  20055  FWHM full 10.99 px  core  6.31 px  0.00944 nm/px  R full  5876  core 10226
+  m 36  x 1351.7  612.8450 nm  peak   1064  FWHM full 12.99 px  core  7.17 px  0.00919 nm/px  R full  5137  core  9307
+  m 36  x 1740.1  616.3594 nm  peak   8026  FWHM full 16.02 px  core 10.02 px  0.00886 nm/px  R full  4341  core  6940
+  m 36  x 2367.9  621.7281 nm  peak   2419  FWHM full 18.85 px  core  7.60 px  0.00826 nm/px  R full  3991  core  9905
+  m 36  x 2985.9  626.6495 nm  peak    476  FWHM full 20.92 px  core  8.58 px  0.00758 nm/px  R full  3952  core  9634
+  m 35  x  467.7  621.7281 nm  peak   3831  FWHM full  5.64 px  core  4.92 px  0.01006 nm/px  R full 10968  core 12562
+  m 35  x  965.9  626.6495 nm  peak  18280  FWHM full 10.82 px  core  6.06 px  0.00974 nm/px  R full  5948  core 10620
+  m 35  x 1364.3  630.4789 nm  peak  10676  FWHM full 13.43 px  core  7.15 px  0.00943 nm/px  R full  4975  core  9346
+  m 35  x 2228.7  638.2991 nm  peak   9125  FWHM full 18.50 px  core  8.66 px  0.00864 nm/px  R full  3992  core  8528
+  m 35  x 2454.9  640.2248 nm  peak  13192  FWHM full 19.38 px  core  8.33 px  0.00840 nm/px  R full  3930  core  9145
+  m 34  x  302.1  638.2991 nm  peak   2154  FWHM full  6.63 px  core  6.27 px  0.01045 nm/px  R full  9216  core  9740
+  m 34  x 1809.6  653.2882 nm  peak  10026  FWHM full 16.25 px  core 11.30 px  0.00931 nm/px  R full  4318  core  6210
+  m 34  x 2552.8  659.8953 nm  peak   2925  FWHM full 19.56 px  core  8.08 px  0.00854 nm/px  R full  3953  core  9564
+  m 33  x  512.5  659.8953 nm  peak   7577  FWHM full  5.61 px  core  4.98 px  0.01063 nm/px  R full 11069  core 12462
+  m 33  x 1666.6  671.7043 nm  peak  17086  FWHM full 15.36 px  core 11.42 px  0.00973 nm/px  R full  4495  core  6045
+  m 32  x 2788.0  703.2413 nm  peak   5955  FWHM full 21.08 px  core  8.93 px  0.00877 nm/px  R full  3804  core  8979
+  m 31  x 1897.7  717.3938 nm  peak   5632  FWHM full 16.78 px  core 14.20 px  0.01011 nm/px  R full  4229  core  4997
+  m 31  x 2634.8  724.5167 nm  peak   4859  FWHM full 20.60 px  core  9.46 px  0.00925 nm/px  R full  3804  core  8286
+  m 30  x  393.8  724.5167 nm  peak   5487  FWHM full  5.87 px  core  5.54 px  0.01176 nm/px  R full 10502  core 11124
+resolving power at targets
+  Na D$_2$   m 38 x 2365.2  6.2 effective lines  FWHM full 19.02 +- 0.56 px = 0.1491 nm  R  3951 +-  116   core  8.19 +- 0.54 px = 0.0642 nm  R  9179 +-  606
+  Na D$_2$   m 37 x  561.0  7.3 effective lines  FWHM full  6.08 +- 0.98 px = 0.0575 nm  R 10239 +- 1655   core  5.24 +- 0.41 px = 0.0496 nm  R 11877 +-  928
+  Na D$_1$   m 38 x 2441.8  6.4 effective lines  FWHM full 19.30 +- 0.63 px = 0.1498 nm  R  3936 +-  129   core  8.21 +- 0.56 px = 0.0637 nm  R  9252 +-  627
+  Na D$_1$   m 37 x  624.2  8.1 effective lines  FWHM full  6.46 +- 1.41 px = 0.0610 nm  R  9672 +- 2107   core  5.26 +- 0.42 px = 0.0496 nm  R 11878 +-  938
+  H$\alpha$  m 34 x 2139.1  5.5 effective lines  FWHM full 18.22 +- 0.80 px = 0.1638 nm  R  4008 +-  176   core  9.01 +- 1.69 px = 0.0810 nm  R  8104 +- 1523
+order numbering offset -1: m*lambda scatter about a cubic in x 43.46 nm
+order numbering offset +0: m*lambda scatter about a cubic in x 0.48 nm
+order numbering offset +1: m*lambda scatter about a cubic in x 43.91 nm

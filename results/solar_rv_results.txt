@@ -1,0 +1,152 @@
+continuum shifted by dx = 1, dy = -17 binned px from the november white light frame
+order m = 52  y(800) =  530.2  traced x  295- 990  rms 0.14 px
+order m = 51  y(800) =  563.0  traced x  250-1015  rms 0.13 px
+order m = 50  y(800) =  594.5  traced x  225-1070  rms 0.15 px
+order m = 49  y(800) =  624.4  traced x  205-1130  rms 0.31 px
+order m = 48  y(800) =  653.2  traced x  190-1140  rms 0.39 px
+order m = 47  y(800) =  680.9  traced x  170-1185  rms 0.41 px
+order m = 46  y(800) =  707.6  traced x  160-1205  rms 0.40 px
+order m = 45  y(800) =  733.4  traced x  155-1265  rms 0.40 px
+order m = 44  y(800) =  758.2  traced x  125-1280  rms 0.29 px
+order m = 43  y(800) =  782.1  traced x  125-1315  rms 0.32 px
+order m = 42  y(800) =  805.2  traced x  110-1350  rms 0.30 px
+order m = 41  y(800) =  827.5  traced x  110-1395  rms 0.24 px
+order m = 40  y(800) =  849.2  traced x  100-1425  rms 0.28 px
+order m = 39  y(800) =  870.0  traced x  100-1450  rms 0.21 px
+order m = 38  y(800) =  890.3  traced x  105-1520  rms 0.21 px
+order m = 37  y(800) =  909.8  traced x   95-1540  rms 0.21 px
+order m = 36  y(800) =  928.8  traced x   85-1570  rms 0.19 px
+order m = 35  y(800) =  947.1  traced x  120-1620  rms 0.17 px
+order m = 34  y(800) =  964.8  traced x  135-1635  rms 0.14 px
+order m = 33  y(800) =  982.0  traced x   95-1665  rms 0.14 px
+order m = 32  y(800) =  998.7  traced x   90-1670  rms 0.11 px
+order m = 31  y(800) = 1014.9  traced x   80-1670  rms 0.11 px
+order m = 30  y(800) = 1030.7  traced x  150-1670  rms 0.10 px
+order m = 29  y(800) = 1046.0  traced x   80-1670  rms 0.12 px
+order m = 28  y(800) = 1061.0  traced x   80-1670  rms 0.12 px
+order m = 27  y(800) = 1075.7  traced x   85-1670  rms 0.12 px
+order m = 26  y(800) = 1090.1  traced x   85-1670  rms 0.11 px
+order m = 25  y(800) = 1104.3  traced x  100-1670  rms 0.12 px
+order m = 24  y(800) = 1118.4  traced x   90-1670  rms 0.13 px
+order m = 23  y(800) = 1132.4  traced x  100-1670  rms 0.14 px
+order m = 22  y(800) = 1146.4  traced x  115-1670  rms 0.21 px
+neon solution refit in binned pixels: 37 lines, rms 0.53 binned px
+He I  438.793  m 50  neon-predicted x   495.5  found   498.2  offset  +2.68  peak/noise    5.7
+He I  443.755  m 50  neon-predicted x   869.2  found   881.7  offset +12.51  peak/noise    2.3
+He I  447.148  m 49  neon-predicted x   452.4  found   455.4  offset  +3.01  peak/noise  148.9
+He I  471.315  m 47  neon-predicted x   813.2  found   819.7  offset  +6.55  peak/noise   25.0
+He I  492.193  m 45  neon-predicted x   808.2  found   814.4  offset  +6.14  peak/noise   65.7
+He I  501.568  m 44  neon-predicted x   686.5  found   692.9  offset  +6.43  peak/noise  248.6
+He I  504.774  m 44  neon-predicted x   903.7  found   910.5  offset  +6.85  peak/noise    7.0
+He I  504.774  m 43  neon-predicted x   158.2  found   157.7  offset  -0.53  peak/noise    3.0
+He I  587.562  m 38  neon-predicted x  1092.0  found  1098.1  offset  +6.10  peak/noise  542.5
+He I  587.562  m 37  neon-predicted x   204.9  found   210.8  offset  +5.82  peak/noise  537.0
+He I  667.815  m 33  neon-predicted x   637.9  found   643.4  offset  +5.53  peak/noise  763.6
+He I  706.519  m 32  neon-predicted x  1586.1  found  1591.7  offset  +5.57  peak/noise   48.1
+He I  706.519  m 31  neon-predicted x   436.4  found   442.7  offset  +6.36  peak/noise  593.2
+He I  728.135  m 31  neon-predicted x  1518.2  found  1524.6  offset  +6.43  peak/noise   14.7
+He I  728.135  m 30  neon-predicted x   351.9  found   357.7  offset  +5.80  peak/noise  170.0
+H I  434.047  m 51  neon-predicted x   789.9  found   794.2  offset  +4.26  peak/noise   22.1
+H I  486.135  m 46  neon-predicted x  1149.3  found  1154.7  offset  +5.47  peak/noise   65.0
+H I  486.135  m 45  neon-predicted x   402.0  found   406.3  offset  +4.33  peak/noise  248.6
+H I  656.280  m 34  neon-predicted x  1069.3  found  1073.4  offset  +4.09  peak/noise  561.9
+joint fit: neon lines shifted by +5.60 binned px plus 17 lamp lines   neon rms 0.61 px   lamp rms 0.94 px
+   He I  438.793  m 50  x   498.2  resid +1.62 px
+   He I  447.148  m 49  x   455.4  resid +1.26 px
+   He I  471.315  m 47  x   819.7  resid -1.25 px
+   He I  492.193  m 45  x   814.4  resid -0.78 px
+   He I  501.568  m 44  x   692.9  resid -1.21 px
+   He I  504.774  m 44  x   910.5  resid -1.31 px
+   He I  587.562  m 38  x  1098.1  resid -0.40 px
+   He I  587.562  m 37  x   210.8  resid -0.61 px
+   He I  667.815  m 33  x   643.4  resid +0.39 px
+   He I  706.519  m 32  x  1591.7  resid +0.03 px
+   He I  706.519  m 31  x   442.7  resid -0.17 px
+   He I  728.135  m 31  x  1524.6  resid -1.07 px
+   He I  728.135  m 30  x   357.7  resid +0.52 px
+   H I  434.047  m 51  x   794.2  resid +0.83 px
+   H I  486.135  m 46  x  1154.7  resid +0.57 px
+   H I  486.135  m 45  x   406.3  resid +0.24 px
+   H I  656.280  m 34  x  1073.4  resid +1.51 px
+mean residual: He I -0.23 px, H I +0.79 px
+lamp-only 6-term solution rms 0.90 binned px
+center  median counts per column in m37:   9767   9762   9938   9902   9895
+left    median counts per column in m37:   2291   5373   6158   6425
+right   median counts per column in m37:   3980   3671   3273
+top     median counts per column in m37:   3405   3373   3399   3177
+bottom  median counts per column in m37:  42533  42630  43639  43895  44505
+velocity scale: 8.75 km/s per px (solar chunks), 8.74 km/s per px (na d)   chunks: 158 solar, 10 telluric, 4 na d
+sun_center.0007.fits       solar -0.095 px  telluric -0.040 px  na d -0.025 px   corrected v: solar  -0.48  na d  +0.13 km/s
+sun_center.0008.fits       solar -0.106 px  telluric -0.046 px  na d -0.007 px   corrected v: solar  -0.52  na d  +0.34 km/s
+sun_center.0009.fits       solar +0.002 px  telluric -0.000 px  na d +0.061 px   corrected v: solar  +0.02  na d  +0.54 km/s
+sun_center.0010.fits       solar +0.030 px  telluric +0.030 px  na d -0.054 px   corrected v: solar  +0.01  na d  -0.73 km/s
+sun_center.0011.fits       solar +0.131 px  telluric +0.048 px  na d +0.099 px   corrected v: solar  +0.73  na d  +0.45 km/s
+sun_left_limb.0003.fits    solar -0.526 px  telluric -0.450 px  na d -1.621 px   corrected v: solar  -0.66  na d -10.24 km/s
+sun_left_limb.0004.fits    solar -0.613 px  telluric -0.518 px  na d -0.333 px   corrected v: solar  -0.83  na d  +1.62 km/s
+sun_left_limb.0005.fits    solar -0.466 px  telluric -0.580 px  na d -0.507 px   corrected v: solar  +1.00  na d  +0.64 km/s
+sun_left_limb.0006.fits    solar -0.420 px  telluric -0.247 px  na d -0.845 px   corrected v: solar  -1.51  na d  -5.23 km/s
+sun_right_limb.0012.fits   solar +0.220 px  telluric +0.456 px  na d +0.158 px   corrected v: solar  -2.06  na d  -2.61 km/s
+sun_right_limb.0013.fits   solar +0.274 px  telluric +0.387 px  na d +0.457 px   corrected v: solar  -0.99  na d  +0.62 km/s
+sun_right_limb.0014.fits   solar +0.301 px  telluric +0.552 px  na d +0.716 px   corrected v: solar  -2.19  na d  +1.44 km/s
+sun_top.0015.fits          solar +0.430 px  telluric -0.016 px  na d +0.240 px   corrected v: solar  +3.90  na d  +2.23 km/s
+sun_top.0016.fits          solar +0.359 px  telluric +0.512 px  na d +0.060 px   corrected v: solar  -1.34  na d  -3.96 km/s
+sun_top.0017.fits          solar +0.365 px  telluric -0.102 px  na d +0.569 px   corrected v: solar  +4.08  na d  +5.87 km/s
+sun_top.0018.fits          solar +0.466 px  telluric +0.323 px  na d +0.836 px   corrected v: solar  +1.25  na d  +4.49 km/s
+sun_bottom.0019.fits       solar +1.929 px  telluric +1.992 px  na d +1.568 px   corrected v: solar  -0.55  na d  -3.71 km/s
+sun_bottom.0020.fits       solar +1.907 px  telluric +2.012 px  na d +1.679 px   corrected v: solar  -0.91  na d  -2.91 km/s
+sun_bottom.0021.fits       solar +1.931 px  telluric +2.005 px  na d +1.566 px   corrected v: solar  -0.65  na d  -3.84 km/s
+sun_bottom.0022.fits       solar +2.012 px  telluric +2.022 px  na d +1.671 px   corrected v: solar  -0.09  na d  -3.07 km/s
+sun_bottom.0023.fits       solar +2.022 px  telluric +2.045 px  na d +1.680 px   corrected v: solar  -0.20  na d  -3.19 km/s
+center  raw solar -0.007+-0.044 px  telluric -0.002+-0.019 px  corrected v solar  -0.05+-0.23 km/s  na d  +0.15+-0.23 km/s
+left    raw solar -0.506+-0.042 px  telluric -0.449+-0.072 px  corrected v solar  -0.50+-0.53 km/s  na d  -3.30+-2.76 km/s
+right   raw solar +0.265+-0.024 px  telluric +0.465+-0.048 px  corrected v solar  -1.75+-0.38 km/s  na d  -0.18+-1.24 km/s
+top     raw solar +0.405+-0.026 px  telluric +0.179+-0.144 px  corrected v solar  +1.97+-1.28 km/s  na d  +2.16+-2.17 km/s
+bottom  raw solar +1.960+-0.024 px  telluric +2.015+-0.009 px  corrected v solar  -0.48+-0.15 km/s  na d  -3.34+-0.18 km/s
+(v_left - v_right)/2 = +0.62 +- 0.33 km/s   expected 1.76-1.81 km/s for P = 21-24 deg (equator 1.98 km/s)
+(v_top - v_bottom)/2 = +1.23 +- 0.64 km/s   expected +-0.56-0.65 km/s
+mean of the four limbs relative to center = -0.19 +- 0.36 km/s
+na d alone: (v_left - v_right)/2 = -1.56 +- 1.51 km/s
+fraction of expected east-west signal: 0.35 +- 0.18
+left    stack: solar -0.507 px  telluric -0.471 px  corrected v  -0.32 km/s
+right   stack: solar +0.270 px  telluric +0.515 px  corrected v  -2.14 km/s
+top     stack: solar +0.446 px  telluric +0.113 px  corrected v  +2.91 km/s
+bottom  stack: solar +1.949 px  telluric +2.017 px  corrected v  -0.60 km/s
+A band only: (v_left - v_right)/2 = +1.08 +- 0.52 km/s
+B band only: (v_left - v_right)/2 = +0.05 +- 0.33 km/s
+telluric reference systematic (half the a-b difference): 0.51 km/s
+telluric shift drift (frames 3-18): +0.057 px per frame, scatter about the line 0.224 px
+bottom frames sit +1.40 px above the extrapolated drift
+na d 588.995 in the center stack: x = 280.61, lamp solution predicts 285.60, offset -4.99 px = -43.6 km/s
+na d 589.592 in the center stack: x = 312.57, lamp solution predicts 317.23, offset -4.66 px = -40.7 km/s
+run 2 sun_center.0034.fits       solar +1.843 px  telluric +2.137 px  corrected v  -2.57 km/s
+run 2 sun_center.0035.fits       solar +1.727 px  telluric +1.976 px  corrected v  -2.18 km/s
+run 2 sun_center.0036.fits       solar +1.862 px  telluric +2.091 px  corrected v  -2.00 km/s
+run 2 sun_center.0037.fits       solar +1.835 px  telluric +2.102 px  corrected v  -2.33 km/s
+run 2 sun_left_limb.0024.fits    solar +1.620 px  telluric +1.808 px  corrected v  -1.65 km/s
+run 2 sun_left_limb.0025.fits    solar +1.708 px  telluric +1.978 px  corrected v  -2.37 km/s
+run 2 sun_left_limb.0026.fits    solar +1.707 px  telluric +2.002 px  corrected v  -2.58 km/s
+run 2 sun_left_limb.0027.fits    solar +1.748 px  telluric +2.076 px  corrected v  -2.87 km/s
+run 2 sun_left_limb.0028.fits    solar +1.688 px  telluric +2.050 px  corrected v  -3.17 km/s
+run 2 sun_right_limb.0029.fits   solar +1.482 px  telluric +1.204 px  corrected v  +2.44 km/s
+run 2 sun_right_limb.0030.fits   solar +1.405 px  telluric +1.439 px  corrected v  -0.30 km/s
+run 2 sun_right_limb.0031.fits   solar +1.470 px  telluric +1.406 px  corrected v  +0.55 km/s
+run 2 sun_right_limb.0032.fits   solar +1.462 px  telluric +1.408 px  corrected v  +0.47 km/s
+run 2 sun_right_limb.0033.fits   solar +1.549 px  telluric +1.502 px  corrected v  +0.41 km/s
+run 2 sun_top.0038.fits          solar +3.193 px  telluric +3.339 px  corrected v  -1.28 km/s
+run 2 sun_top.0039.fits          solar +3.229 px  telluric +3.342 px  corrected v  -0.99 km/s
+run 2 sun_top.0040.fits          solar +3.199 px  telluric +3.340 px  corrected v  -1.24 km/s
+run 2 sun_bottom.0041.fits       solar +2.138 px  telluric +2.022 px  corrected v  +1.02 km/s
+run 2 sun_bottom.0042.fits       solar +2.127 px  telluric +1.954 px  corrected v  +1.52 km/s
+run 2 sun_bottom.0043.fits       solar +2.136 px  telluric +2.005 px  corrected v  +1.15 km/s
+run 2 sun_bottom.0044.fits       solar +2.083 px  telluric +1.926 px  corrected v  +1.38 km/s
+center  run 1  -0.05 +- 0.23 km/s   run 2  -2.27 +- 0.12 km/s
+left    run 1  -0.50 +- 0.53 km/s   run 2  -2.53 +- 0.26 km/s
+right   run 1  -1.75 +- 0.38 km/s   run 2  +0.72 +- 0.46 km/s
+top     run 1  +1.97 +- 1.28 km/s   run 2  -1.17 +- 0.09 km/s
+bottom  run 1  -0.48 +- 0.15 km/s   run 2  +1.27 +- 0.11 km/s
+(v_left - v_right)/2: run 1 +0.62 +- 0.33, run 2 -1.62 +- 0.26 km/s, difference 2.24 +- 0.42 km/s (5.3 sigma)
+run 2 disk center relative to run 1 disk center: -2.22 +- 0.26 km/s (should be ~0)
+run 1 center  solar lines vs lamp solution: median offset -4.51 px, stretch +2.25 px per 1000 px, 16 lines
+run 1 bottom  solar lines vs lamp solution: median offset -2.27 px, stretch +3.02 px per 1000 px, 18 lines
+run 2 center  solar lines vs lamp solution: median offset -2.45 px, stretch +1.77 px per 1000 px, 19 lines
+run 2 top     solar lines vs lamp solution: median offset -1.07 px, stretch +2.89 px per 1000 px, 19 lines

@@ -1,0 +1,35 @@
+files: 5 bias, 5 dark, 5 flat, shape (844, 1117)
+
+gain header        0.370 e-/ADU
+gain PTC           0.3741 +/- 0.0014 e-/ADU   pairs [0.3707 0.3735 0.3772 0.3749]
+
+bias level         1395.6 ADU   per-frame medians [1403. 1402. 1402. 1401. 1396.]   frame-to-frame std 2.77 ADU
+read noise         44.16 ADU = 16.52 e-   pairs [44.18 44.17 44.12 44.17]
+bias column ramp   ptp 290.2 ADU   edges 1658.2, 1605.8   minimum 1368.0
+bias row ramp      ptp 23.0 ADU
+bias pattern       column jitter frame-to-frame 1.84 ADU   small-scale rms 24.03 ADU
+bias cosmics >8RN  per frame [ 0 31 23  0  0]
+
+dark current       -2.80 +/- 2.77 (bias drift) ADU per dark = -1.05 +/- 1.04 e-
+dark current rate  -0.2095 +/- 0.2076 e-/s/pix
+dark spatial rms   27.65 ADU   pure read noise would be 27.93 ADU
+amp glow           lower-left 50x50 37.1 ADU   100x100 19.7 ADU
+hot pixels >5sig   171
+dark cosmics >8RN  per frame [ 0  9  0  0 20]
+
+flat levels        [17137.2 17150.4 17144.2 17140.4 17137.6]   relative [1.      1.00077 1.00041 1.00019 1.00002]
+flat illumination  0.1/50/99.9 pct [0.8011 1.0133 1.0688]   brightest (row, col) (np.int64(544), np.int64(584))
+flat pair ratio    rms 0.01805   shot+read expected 0.01815
+flat highpass rms  0.00604   propagated noise 0.00582   PRNU 0.00162
+
+read noise / frame (ADU)                           44.159
+read noise / frame (e-)                            16.518
+master bias sigma, global RN/sqrt(N) (ADU)         19.749
+master bias sigma, per-pixel map median (ADU)      18.076
+master dark sigma, global (ADU)                    27.929
+master dark sigma, per-pixel map median (ADU)      18.068
+master flat sigma, propagated (median, frac)       0.0058201
+master flat sigma, empirical (median, frac)        0.0052688
+flat shot noise / frame (median, frac)             0.012488
+flat signal / frame (ADU)                          16939
+flat signal / frame (e-)                           6336.1

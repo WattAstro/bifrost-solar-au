@@ -1,0 +1,14 @@
+gain 0.392 e-/ADU (PTC, 13401 boxes)   read noise 31.9 ADU = 12.5 e-
+  -1.5  tickgood.2026-11-03.0015.fits    FWHM   9.00 +/- 0.28 (scatter 1.30)  contrast 0.921 +/- 0.003  peak   4267 +/-  168 ADU  scaled   4267  light x 1.00  SNR  38.2 +/-  0.9  ped  1123  n 21  y   2125
+     1  tickone.2026-11-03.0005.fits     FWHM  17.06 +/- 0.54 (scatter 2.46)  contrast 0.525 +/- 0.030  peak   2671 +/-  115 ADU  scaled   1398  light x 1.91  SNR  25.3 +/-  0.9  ped  1150  n 21  y   2174
+     3  tickthree.2026-11-03.0009.fits   FWHM  15.29 +/- 0.57 (scatter 2.60)  contrast 0.194 +/- 0.007  peak   3602 +/-  231 ADU  scaled    606  light x 5.94  SNR  20.9 +/-  1.0  ped  1187  n 21  y   1128
+     4  tickfour.2026-11-03.0010.fits    FWHM  14.40 +/- 0.50 (scatter 2.27)  contrast 0.085 +/- 0.003  peak   2386 +/-  166 ADU  scaled    217  light x11.00  SNR  11.8 +/-  0.6  ped  1208  n 21  y   1032
+     5  tickfive.2026-11-03.0011.fits    FWHM  13.66 +/- 0.85 (scatter 3.92)  contrast 0.080 +/- 0.005  peak    799 +/-   49 ADU  scaled    196  light x 4.08  SNR   6.5 +/-  0.3  ped  1167  n 21  y   1030
+     6  ticksix.2026-11-03.0012.fits     FWHM  13.05 +/- 0.85 (scatter 3.88)  contrast 0.076 +/- 0.007  peak    756 +/-   48 ADU  scaled    166  light x 4.54  SNR   6.1 +/-  0.3  ped  1181  n 21  y   1021
+     7  tickseven.2026-11-03.0013.fits   FWHM  15.14 +/- 1.06 (scatter 4.86)  contrast 0.062 +/- 0.008  peak    433 +/-   25 ADU  scaled    117  light x 3.70  SNR   4.1 +/-  0.3  ped  1183  n 21  y   1006
+     8  tickeight.2026-11-03.0014.fits   FWHM  13.21 +/- 1.16 (scatter 5.33)  contrast 0.051 +/- 0.006  peak    421 +/-   27 ADU  scaled    111  light x 3.77  SNR   3.8 +/-  0.3  ped  1415  n 21  y   1023
+repeat  tickgood.2026-11-03.0016.fits    FWHM   9.02 +/- 0.29 (scatter 1.32)  contrast 0.931 +/- 0.002  peak   4252 +/-  161 ADU  scaled   4434  light x 0.96  SNR  38.2 +/-  0.8  ped  1126  n 21  y   2125
+blank frame median 1157  max-99.9 pct 1271
+neon spots 42  FWHM x (dispersion) median 10.28  16-84 [ 5.61 16.88]   FWHM y median 8.09  16-84 [ 5.08 10.76]
+design (gamma = 5 deg): na d order 38.04 -> m = 38   FSR 15.5 nm   0.0105 nm/pixel   D2-D1 = 57 pixels
+line FWHM 0.108 nm   R = 5481   2 km/s shift = 0.38 pixels

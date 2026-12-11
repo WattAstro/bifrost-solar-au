@@ -1,0 +1,78 @@
+seed order labeled m = 33:  1 lines matched, rms inf nm
+seed order labeled m = 34:  2 lines matched, rms inf nm
+seed order labeled m = 35:  1 lines matched, rms inf nm
+seed order labeled m = 36: 29 lines matched, rms 0.0116 nm
+seed order labeled m = 37:  1 lines matched, rms inf nm
+seed order labeled m = 38:  1 lines matched, rms inf nm
+seed order labeled m = 39:  2 lines matched, rms inf nm
+order m = 52  y(1500) = 1088  traced x  900-1710  rms 0.33 px  bend  80.8 px
+order m = 51  y(1500) = 1152  traced x  660-1750  rms 0.27 px  bend 117.6 px
+order m = 50  y(1500) = 1219  traced x  640-1920  rms 0.39 px  bend 121.5 px
+order m = 49  y(1500) = 1276  traced x  540-1990  rms 0.51 px  bend 134.9 px
+order m = 48  y(1500) = 1333  traced x  500-2130  rms 0.84 px  bend 139.3 px
+order m = 47  y(1500) = 1389  traced x  430-2210  rms 0.53 px  bend 148.6 px
+order m = 46  y(1500) = 1444  traced x  410-2250  rms 0.73 px  bend 146.8 px
+order m = 45  y(1500) = 1497  traced x  380-2390  rms 0.81 px  bend 147.8 px
+order m = 44  y(1500) = 1546  traced x  370-2400  rms 0.45 px  bend 145.6 px
+order m = 43  y(1500) = 1594  traced x  320-2490  rms 0.40 px  bend 149.9 px
+order m = 42  y(1500) = 1641  traced x  340-2540  rms 0.45 px  bend 142.8 px
+order m = 41  y(1500) = 1686  traced x  290-2680  rms 0.44 px  bend 147.4 px
+order m = 40  y(1500) = 1729  traced x  260-2730  rms 0.40 px  bend 148.9 px
+order m = 39  y(1500) = 1771  traced x  280-2740  rms 0.36 px  bend 142.3 px
+order m = 38  y(1500) = 1811  traced x  230-2840  rms 0.26 px  bend 146.6 px
+order m = 37  y(1500) = 1851  traced x  230-2980  rms 0.35 px  bend 143.5 px
+order m = 36  y(1500) = 1889  traced x  220-3050  rms 0.26 px  bend 141.9 px
+order m = 35  y(1500) = 1925  traced x  260-3140  rms 0.27 px  bend 132.7 px
+order m = 34  y(1500) = 1961  traced x  210-3190  rms 0.20 px  bend 138.1 px
+order m = 33  y(1500) = 1995  traced x  190-3280  rms 0.28 px  bend 138.3 px
+order m = 32  y(1500) = 2028  traced x  200-3320  rms 0.26 px  bend 134.1 px
+order m = 31  y(1500) = 2061  traced x  230-3340  rms 0.25 px  bend 127.3 px
+order m = 30  y(1500) = 2093  traced x  280-3340  rms 0.22 px  bend 117.7 px
+order m = 29  y(1500) = 2124  traced x  300-3340  rms 0.22 px  bend 113.0 px
+order m = 28  y(1500) = 2154  traced x  360-3340  rms 0.17 px  bend 103.5 px
+order m = 27  y(1500) = 2184  traced x  210-3340  rms 0.22 px  bend 122.3 px
+order m = 26  y(1500) = 2212  traced x  240-3340  rms 0.22 px  bend 115.9 px
+order m = 25  y(1500) = 2241  traced x  200-3340  rms 0.24 px  bend 120.0 px
+order m = 24  y(1500) = 2269  traced x  230-3340  rms 0.23 px  bend 114.1 px
+order m = 23  y(1500) = 2297  traced x  280-3330  rms 0.21 px  bend 105.8 px
+order m = 22  y(1500) = 2325  traced x  310-2740  rms 0.22 px  bend 100.3 px
+wavelength solution: 37 neon lines in orders 30-43   rms 0.0095 nm = 1.06 px
+   m 43  x  1169.0   511.6503 nm  resid  0.43 px
+   m 41  x   744.9   533.0778 nm  resid  0.08 px
+   m 41  x   867.1   534.1094 nm  resid  0.35 px
+   m 41  x   893.3   534.3283 nm  resid  0.29 px
+   m 41  x  1595.4   540.0562 nm  resid  1.05 px
+   m 39  x  1746.5   568.9816 nm  resid -1.28 px
+   m 38  x   885.4   576.4419 nm  resid -0.96 px
+   m 38  x  1517.0   582.0156 nm  resid -0.29 px
+   m 38  x  1898.0   585.2488 nm  resid  2.32 px
+   m 38  x  2263.9   588.1895 nm  resid -0.77 px
+   m 37  x   475.4   588.1895 nm  resid  0.72 px
+   m 37  x  1153.1   594.4834 nm  resid -1.01 px
+   m 37  x  1494.6   597.5534 nm  resid  0.06 px
+   m 37  x  2131.6   602.9997 nm  resid -0.79 px
+   m 37  x  2686.0   607.4338 nm  resid -0.93 px
+   m 37  x  2972.8   609.6163 nm  resid  1.18 px
+   m 36  x   319.2   602.9997 nm  resid  0.68 px
+   m 36  x   776.4   607.4338 nm  resid -0.94 px
+   m 36  x  1005.9   609.6163 nm  resid -1.20 px
+   m 36  x  1351.7   612.8450 nm  resid -0.51 px
+   m 36  x  1740.1   616.3594 nm  resid  0.39 px
+   m 36  x  2367.9   621.7281 nm  resid -1.07 px
+   m 36  x  2985.9   626.6495 nm  resid  1.56 px
+   m 35  x   467.7   621.7281 nm  resid  0.09 px
+   m 35  x   965.9   626.6495 nm  resid -1.18 px
+   m 35  x  1364.3   630.4789 nm  resid -0.21 px
+   m 35  x  2228.7   638.2991 nm  resid -0.91 px
+   m 35  x  2454.9   640.2248 nm  resid -1.20 px
+   m 34  x   302.1   638.2991 nm  resid  0.13 px
+   m 34  x  1809.6   653.2882 nm  resid  2.62 px
+   m 34  x  2552.8   659.8953 nm  resid -1.22 px
+   m 33  x   512.5   659.8953 nm  resid -0.22 px
+   m 33  x  1666.6   671.7043 nm  resid  2.53 px
+   m 32  x  2788.0   703.2413 nm  resid -0.21 px
+   m 31  x  1897.7   717.3938 nm  resid  1.17 px
+   m 31  x  2634.8   724.5167 nm  resid -0.75 px
+   m 30  x   393.8   724.5167 nm  resid -0.03 px
+order 38: na d at x = 2365 and 2442 on 334 ADU of continuum   dispersion 0.00784 nm/px   D2-D1 = 76 px   2 km/s = 0.50 px   neon within 8 nm: [582.0156 585.2488 588.1895]
+order 37: na d at x = 561 and 624 on 432 ADU of continuum   dispersion 0.00947 nm/px   D2-D1 = 63 px   2 km/s = 0.41 px   neon within 8 nm: [588.1895 594.4834]
